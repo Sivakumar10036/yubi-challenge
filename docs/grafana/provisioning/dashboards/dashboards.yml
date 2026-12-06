@@ -1,0 +1,11 @@
+apiVersion: 1
+
+providers:
+  - name: VoxGuard
+    orgId: 1
+    folder: VoxGuard AI
+    type: file
+    disableDeletion: false
+    editable: true
+    options:
+      path: /var/lib/grafana/dashboards

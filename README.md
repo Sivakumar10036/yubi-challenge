@@ -481,4 +481,4 @@ Refer to [AI_ASSISTANCE_LOG.md](AI_ASSISTANCE_LOG.md).
 | Problem Statement | Problem 4 – AI Voice Agent Safety & Invariant Verification |
 | Project Name | VoxGuard AI |
 | GitHub Repository | https://github.com/Sivakumar10036/yubi-challenge |
-| Target Commit SHA | To be updated after final commit |
+| Target Commit SHA | a1cb002d3fec24d0a363d1bce4ffd10ab30c91e4 |
